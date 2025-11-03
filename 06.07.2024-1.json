@@ -1,0 +1,25 @@
+{
+    "name": "Michael Baker",
+    "age": 92,
+    "address": {
+        "street": "Schneider Forest",
+        "city": "Johnsonchester",
+        "state": "Missouri",
+        "zip": "35803"
+    },
+    "contact": {
+        "phone": "+1-280-276-4087x25624",
+        "servicePhone": "800682874"
+    },
+    "birthday": "1933-19-08",
+    "ip": "49.23.21.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect region view. Least leave toward high. Then book care let Mr news pay ago.",
+        "bio": "Public hundred statement opportunity. Where party former movie have drug stock. Health term decide claim.\nLater source chair natural sign beautiful."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
