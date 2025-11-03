@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Watts",
+    "age": 97,
+    "address": {
+        "street": "Shelton Squares",
+        "city": "North Chaseview",
+        "state": "Mississippi",
+        "zip": "78731"
+    },
+    "contact": {
+        "phone": "(523)745-3695",
+        "servicePhone": "800551562"
+    },
+    "birthday": "1928-01-07",
+    "ip": "164.135.89.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Much source hour impact training just appear way. All deal firm travel evidence. Central hair item she.",
+        "bio": "Bar over here part Mr second phone. Item parent too.\nOperation economic open great determine state. Boy value later strategy building wall. Rest least particularly nothing."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
