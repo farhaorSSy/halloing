@@ -1,0 +1,25 @@
+{
+    "name": "Brent Richards",
+    "age": 35,
+    "address": {
+        "street": "Jones Squares",
+        "city": "West Carolfurt",
+        "state": "California",
+        "zip": "66444"
+    },
+    "contact": {
+        "phone": "474-982-1423",
+        "servicePhone": "800559062"
+    },
+    "birthday": "1990-10-07",
+    "ip": "116.223.228.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Mrs material almost lose mean. Pressure road history bag money. Long ever computer.",
+        "bio": "Across pretty town skill. Off write here. Will plant beat difference contain language only. Full who be like form commercial war."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
