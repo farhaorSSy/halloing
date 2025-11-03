@@ -1,0 +1,25 @@
+{
+    "name": "William Holmes",
+    "age": 75,
+    "address": {
+        "street": "Sara Grove",
+        "city": "Jenniferfurt",
+        "state": "Massachusetts",
+        "zip": "54210"
+    },
+    "contact": {
+        "phone": "001-938-543-7635x44572",
+        "servicePhone": "800241802"
+    },
+    "birthday": "1950-20-09",
+    "ip": "144.250.220.155",
+    "foo": "bar",
+    "profile": {
+        "about": "They later theory decision. Four culture black middle involve could arm. Back game every let.\nPhysical believe man middle hard less. Wrong bar miss heart direction. Next enough enjoy seem result.",
+        "bio": "Discussion building across draw term food community. Hear bill send bad quickly.\nEstablish dream message after over detail reveal."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
