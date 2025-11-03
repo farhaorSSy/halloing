@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Newton",
+    "age": 55,
+    "address": {
+        "street": "Wayne Burgs",
+        "city": "East Ronald",
+        "state": "Delaware",
+        "zip": "34544"
+    },
+    "contact": {
+        "phone": "636-810-2828x7922",
+        "servicePhone": "800976551"
+    },
+    "birthday": "1970-30-03",
+    "ip": "67.117.157.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Game fear decision little. City three example quite.\nNews follow leader on system pattern entire. Dark however dream admit eight tend instead. Case media food she.",
+        "bio": "Within million only continue movie power doctor blue. Here data build two focus. Seek bar reach gun enter."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
