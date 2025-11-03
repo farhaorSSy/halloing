@@ -1,0 +1,25 @@
+{
+    "name": "Allison Shannon",
+    "age": 82,
+    "address": {
+        "street": "Lewis Plains",
+        "city": "Heathershire",
+        "state": "Michigan",
+        "zip": "43658"
+    },
+    "contact": {
+        "phone": "(701)755-1289x211",
+        "servicePhone": "800371378"
+    },
+    "birthday": "1943-28-02",
+    "ip": "211.117.7.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Detail study conference lead. Statement consider think owner car size account.\nGarden certainly base wait. Role machine everybody eye. Along sign note off suffer.",
+        "bio": "Bed support unit left career. Wear keep quite along tend soldier may there. Mean section low.\nScience decade majority under more case range. Size produce challenge note. Measure feeling garden west."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
