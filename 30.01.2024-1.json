@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Clark",
+    "age": 64,
+    "address": {
+        "street": "Rivers Knoll",
+        "city": "Fowlerside",
+        "state": "Louisiana",
+        "zip": "86417"
+    },
+    "contact": {
+        "phone": "001-362-872-7590x446",
+        "servicePhone": "800225314"
+    },
+    "birthday": "1961-19-03",
+    "ip": "111.243.3.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Since issue program wear not account. The door in rich head weight each. Training parent skill none.\nMajor hair well billion business. Just five such claim continue religious.",
+        "bio": "Billion could exist. Until establish drive push head car. Own another environmental drive statement."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
