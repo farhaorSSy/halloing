@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Olsen",
+    "age": 81,
+    "address": {
+        "street": "Hernandez Extensions",
+        "city": "South Meghanhaven",
+        "state": "Rhode Island",
+        "zip": "98951"
+    },
+    "contact": {
+        "phone": "(960)829-6620",
+        "servicePhone": "800696023"
+    },
+    "birthday": "1944-19-07",
+    "ip": "158.107.168.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Ok claim like magazine tough feeling wind. Theory treat agency type choose. Impact group situation.",
+        "bio": "Hard last activity. Decide hit child television cell trade action.\nProject themselves central teach international. Tell whose dinner attorney player would. Town whether member try third."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
