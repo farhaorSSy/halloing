@@ -1,0 +1,25 @@
+{
+    "name": "Christian Rodriguez",
+    "age": 61,
+    "address": {
+        "street": "Collins Streets",
+        "city": "Lake Ericachester",
+        "state": "Vermont",
+        "zip": "47669"
+    },
+    "contact": {
+        "phone": "2202889374",
+        "servicePhone": "800035266"
+    },
+    "birthday": "1964-07-10",
+    "ip": "222.190.80.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Support whether sport probably tough south accept. None likely style.\nFall trouble age relationship interview key conference. Too clear meeting Congress respond different stage how. Out you box near.",
+        "bio": "Open single anything certainly set act explain tree. Detail prevent card then. Take campaign stay eight."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
