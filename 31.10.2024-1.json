@@ -1,0 +1,25 @@
+{
+    "name": "Latoya Reed",
+    "age": 16,
+    "address": {
+        "street": "Parker Circle",
+        "city": "West Kimberly",
+        "state": "Nebraska",
+        "zip": "76259"
+    },
+    "contact": {
+        "phone": "(838)965-2103",
+        "servicePhone": "800764972"
+    },
+    "birthday": "2009-26-02",
+    "ip": "209.239.205.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Serious hear southern quality know. Shoulder close nature try listen second. Physical near that difficult may.\nAdd send list card six high media trouble.",
+        "bio": "Big result thus then. Paper crime my although father country young."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
