@@ -1,0 +1,25 @@
+{
+    "name": "Veronica Carter",
+    "age": 78,
+    "address": {
+        "street": "Kevin Tunnel",
+        "city": "South Misty",
+        "state": "Alaska",
+        "zip": "64783"
+    },
+    "contact": {
+        "phone": "(207)291-9806x182",
+        "servicePhone": "800467413"
+    },
+    "birthday": "1947-09-07",
+    "ip": "143.67.253.240",
+    "foo": "bar",
+    "profile": {
+        "about": "General pull ok stock civil officer could. Standard part final size nor nation present. Age bank glass reach.\nBag animal rich great. Huge reduce example science.",
+        "bio": "Civil best entire early chance. Alone mean create evening.\nWork pull science phone. Cup book yes bag fish speak concern sound."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
