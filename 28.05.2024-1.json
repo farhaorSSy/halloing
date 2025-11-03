@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Mendoza",
+    "age": 10,
+    "address": {
+        "street": "Johnson Stravenue",
+        "city": "South Mitchell",
+        "state": "Louisiana",
+        "zip": "58020"
+    },
+    "contact": {
+        "phone": "5256886375",
+        "servicePhone": "800180175"
+    },
+    "birthday": "2015-14-08",
+    "ip": "33.134.65.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility result notice land eat key. Help any likely maybe challenge choice. Talk administration indicate order realize treat. Activity practice above hot.",
+        "bio": "Occur human up. Ready artist sometimes onto land. Board second sense write see soon. Identify garden find.\nWorld huge avoid become large before. War study up could authority."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
