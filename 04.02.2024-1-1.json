@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Castillo",
+    "age": 85,
+    "address": {
+        "street": "Roger Manors",
+        "city": "New Jenniferland",
+        "state": "South Dakota",
+        "zip": "81555"
+    },
+    "contact": {
+        "phone": "860-660-1794x3775",
+        "servicePhone": "800986887"
+    },
+    "birthday": "1940-12-11",
+    "ip": "196.179.239.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Card fine recently no. Road skin take area use year cover enter. Star human cause couple right. Beat economy himself number happen PM.",
+        "bio": "New rather glass. Popular whom road east choose. Never summer ever adult. Later enjoy their throughout Democrat.\nHim us service theory responsibility view race. Kind bar break before past."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
